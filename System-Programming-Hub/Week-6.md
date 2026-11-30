@@ -94,6 +94,7 @@ Working Directory → `git add` → Staging Area → `git commit` → Git Direct
 
 <img width="400" alt="image" src="https://github.com/user-attachments/assets/5e28bc26-39e4-4125-a52e-d311c8db0562" />
 
+> A new file first exists in the Working Directory. After git add, it is staged. After git commit, it becomes part of repository history.
 
 
 ## 6. The `.git` Directory
