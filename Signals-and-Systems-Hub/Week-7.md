@@ -75,3 +75,17 @@ Convolution in time becomes multiplication in frequency.
 Σ |x[n]|² = (1/2π) ∫ over one period |X(e^(jω))|² dω
 
 Total energy is equal in the time and frequency domains.
+
+---
+
+| Low & High Freq. |
+|---|
+| <img width="1816" height="879" alt="Low HighFreq" src="https://github.com/user-attachments/assets/f3372be3-34a3-4d0b-ad15-70ff63e5dc10" /> |
+
+| Nine Propreties |
+|---|
+| <img width="1828" height="908" alt="NinePropreties" src="https://github.com/user-attachments/assets/7c852e39-3302-4bb6-a307-c2dde73c0c63" /> |
+
+| Six Pairs |
+|---|
+| <img width="1786" height="876" alt="SixPairs" src="https://github.com/user-attachments/assets/f7667e43-60e2-427c-902b-39f8acf67dfa" /> |
