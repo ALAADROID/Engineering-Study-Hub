@@ -15,13 +15,11 @@ Sampling is the process of taking values from a continuous-time signal at regula
 
 Formulas:
 
-\[
-f_s=\frac{1}{T}
-\]
+**fₛ = 1 / T**
 
-\[
-\omega_s=2\pi f_s=\frac{2\pi}{T}
-\]
+**ωₛ = 2π fₛ = 2π / T**
+
+
 
 ### 3. ADC and DAC
 
