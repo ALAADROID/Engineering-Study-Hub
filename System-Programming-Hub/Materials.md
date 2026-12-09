@@ -31,3 +31,8 @@
 > [Week-10 Lab Practices.odt](https://github.com/user-attachments/files/35504289/Week-10.Lab.Practices.odt)
 
 
+## Week 11 - Docker Networking and Storage:
+> [Week 11 Lab Worksheet.docx](https://github.com/user-attachments/files/36122449/Week.11.Lab.Worksheet.docx)
+
+## week 12 - Docker Compose for a Multi-Service Application:
+> [Week 12 Lab Worksheet.docx](https://github.com/user-attachments/files/36122484/Week.12.Lab.Worksheet.docx)
