@@ -65,3 +65,37 @@ The frequency spacing between copies is:
 ωₛ = 2π / T
 
 These copies are called **Periodic Replicas**.
+
+
+
+
+
+## 7. Band-Limited Signals
+
+A signal is band-limited if its spectrum is zero above a maximum frequency.
+
+- \(f_{\max}\): Highest frequency present in the signal.
+- \(f_s\): Sampling frequency.
+
+## 8. Shannon-Nyquist Sampling Theorem
+
+For perfect reconstruction:
+
+\[
+\boxed{f_s>2f_{\max}}
+\]
+
+The sampling frequency must be greater than twice the highest frequency.
+
+If the sampling frequency is too low, spectral replicas overlap, causing **Aliasing**.
+
+## 9. Reconstruction
+
+Reconstruction converts discrete samples back into a continuous-time signal.
+
+Ideal reconstruction uses Sinc Interpolation:
+
+\[
+x(t)=\sum_{n=-\infty}^{\infty}
+x(nT)\operatorname{sinc}\left(\frac{t-nT}{T}\right)
+\]
