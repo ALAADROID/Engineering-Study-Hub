@@ -1,12 +1,12 @@
 # Week 9 – Laplace Transform
 
-### 1. Why Laplace Transform?
+## 1. Why Laplace Transform?
 
 The Fourier Transform does not exist for every signal.  
 For example, a growing exponential signal may cause the Fourier integral to diverge.  
 The Laplace Transform extends the Fourier Transform by introducing an exponential convergence factor.
 
-### 2. Bilateral Laplace Transform
+## 2. Bilateral Laplace Transform
 
 **X(s) = ∫₋∞^∞ x(t) · e⁻ˢᵗ dt**
 
@@ -17,7 +17,7 @@ Where:
 - **σ**: Real part.
 - **ω**: Imaginary frequency component.
 
-### 3. The s-plane
+## 3. The s-plane
 
 The s-plane is a two-dimensional complex plane.
 
@@ -31,7 +31,7 @@ When **σ = 0**, the Laplace Transform reduces to the Fourier Transform, if the 
 
 
 
-### 4. Bilateral vs Unilateral
+## 4. Bilateral vs Unilateral
 
 **Bilateral:**
 
@@ -46,3 +46,32 @@ When **σ = 0**, the Laplace Transform reduces to the Fourier Transform, if the 
 
 
 
+## 5. Region of Convergence (ROC)
+
+ROC is the set of complex values of *s* for which the Laplace integral converges.
+
+**Important Rules:**
+1. ROC depends only on the real part of *s*.
+2. ROC cannot contain poles.
+3. Finite-duration signals have the entire *s*-plane as their ROC.
+
+
+
+## 6. Three ROC Shapes
+
+* **Right-sided signal:**
+  Re{*s*} > rightmost pole
+
+* **Left-sided signal:**
+  Re{*s*} < leftmost pole
+
+* **Two-sided signal:**
+  ROC is a vertical strip between poles.
+
+
+
+## 7. Important Note
+
+* The same *X*(*s*) can represent different signals if their ROCs are different.
+* For a two-sided signal, the ROC is the intersection of the ROCs of its components.
+* If the intersection is empty, the Laplace Transform does not exist.
