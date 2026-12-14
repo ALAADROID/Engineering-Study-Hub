@@ -91,3 +91,31 @@ ROC is the set of complex values of *s* for which the Laplace integral converges
 | tⁿ e⁻ᵃᵗ u(t) | n! / (s + a)ⁿ⁺¹ | Re(s) > -a |
 
 **Important:** Always include the ROC because the same Laplace expression can represent different time signals.
+
+# Eight Standard Bilateral Laplace Transform Pairs
+
+| # | Time Domain x(t) | Laplace Domain X(s) | ROC |
+|---|---|---|---|
+| 1 | δ(t) | 1 | All s |
+| 2 | u(t) | 1/s | Re(s) > 0 |
+| 3 | e⁻ᵃᵗ u(t) | 1/(s + a) | Re(s) > −a |
+| 4 | −e⁻ᵃᵗ u(−t) | 1/(s + a) | Re(s) < −a |
+| 5 | tⁿ e⁻ᵃᵗ u(t) | n!/(s + a)ⁿ⁺¹ | Re(s) > −a |
+| 6 | cos(ω₀t) u(t) | s/(s² + ω₀²) | Re(s) > 0 |
+| 7 | sin(ω₀t) u(t) | ω₀/(s² + ω₀²) | Re(s) > 0 |
+| 8 | e⁻ᵃᵗ cos(ω₀t) u(t) | (s + a)/((s + a)² + ω₀²) | Re(s) > −a |
+
+## Important Notes
+
+- u(t): Right-sided signal.
+- u(−t): Left-sided signal.
+- Pair 3 and Pair 4 have the same X(s), but different ROCs.
+- Pair 5: n is a non-negative integer.
+- Pair 6 and Pair 7 represent sinusoidal signals.
+- Pair 8 represents a damped cosine signal.
+- Always specify the ROC with the transform.
+
+<img width="1623" height="751" alt="image" src="https://github.com/user-attachments/assets/dc0ea8d3-30c0-4d41-a900-dc6612bcbf32" />
+
+
+<img width="1630" height="758" alt="image" src="https://github.com/user-attachments/assets/d64f88df-bd0e-43b9-b938-ebb681a3e515" />
