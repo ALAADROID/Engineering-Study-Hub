@@ -76,22 +76,6 @@ ROC is the set of complex values of *s* for which the Laplace integral converges
 * For a two-sided signal, the ROC is the intersection of the ROCs of its components.
 * If the intersection is empty, the Laplace Transform does not exist.
 
-
-
-# Part 3 – Standard Laplace Transforms
-
-### Standard Transform Pairs
-
-| Time Domain | Laplace Transform | ROC |
-| :--- | :--- | :--- |
-| δ(t) | 1 | All s |
-| u(t) | 1 / s | Re(s) > 0 |
-| e⁻ᵃᵗ u(t) | 1 / (s + a) | Re(s) > -a |
-| -e⁻ᵃᵗ u(-t) | 1 / (s + a) | Re(s) < -a |
-| tⁿ e⁻ᵃᵗ u(t) | n! / (s + a)ⁿ⁺¹ | Re(s) > -a |
-
-**Important:** Always include the ROC because the same Laplace expression can represent different time signals.
-
 # Eight Standard Bilateral Laplace Transform Pairs
 
 | # | Time Domain x(t) | Laplace Domain X(s) | ROC |
@@ -104,6 +88,8 @@ ROC is the set of complex values of *s* for which the Laplace integral converges
 | 6 | cos(ω₀t) u(t) | s/(s² + ω₀²) | Re(s) > 0 |
 | 7 | sin(ω₀t) u(t) | ω₀/(s² + ω₀²) | Re(s) > 0 |
 | 8 | e⁻ᵃᵗ cos(ω₀t) u(t) | (s + a)/((s + a)² + ω₀²) | Re(s) > −a |
+
+**Important:** Always include the ROC because the same Laplace expression can represent different time signals.
 
 ## Important Notes
 
