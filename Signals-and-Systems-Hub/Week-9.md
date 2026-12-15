@@ -117,5 +117,3 @@ ROC is the set of complex values of *s* for which the Laplace integral converges
 
 <img width="1623" height="751" alt="image" src="https://github.com/user-attachments/assets/dc0ea8d3-30c0-4d41-a900-dc6612bcbf32" />
 
-
-<img width="1630" height="758" alt="image" src="https://github.com/user-attachments/assets/d64f88df-bd0e-43b9-b938-ebb681a3e515" />
