@@ -183,3 +183,86 @@ Y(s) = (1/3)/s - (1/2)/(s+1) + (1/6)/(s+3)
 y(t) = (1/3)u(t)
        - (1/2)e^(-t)u(t)
        + (1/6)e^(-3t)u(t)
+
+
+# Question 3 – Z-Transform & DT-LTI Systems
+
+## 1. Important Transform Pairs
+
+x[n] ↔ X(z)
+x[n−1] ↔ z⁻¹X(z)
+δ[n] ↔ 1
+δ[n−2] ↔ z⁻²
+aⁿu[n] ↔ 1/(1−az⁻¹)
+
+## 2. Transfer Function
+
+Take the Z-transform using zero initial conditions.
+
+H(z) = Y(z)/X(z)
+
+Example:
+
+y[n] − 0.4y[n−1] = x[n]
+
+Y(z) − 0.4z⁻¹Y(z) = X(z)
+
+H(z) = 1/(1−0.4z⁻¹)
+     = z/(z−0.4)
+
+Pole: 0.4
+Zero: 0
+
+## 3. ROC
+
+For causal rational systems:
+
+ROC = |z| > magnitude of outermost pole
+
+Example: |z| > 0.4
+
+Draw a circle centered at 0 with radius 0.4.
+Shade the outside region.
+
+## 4. BIBO Stability
+
+Stable if ROC includes the unit circle |z| = 1.
+
+For causal systems:
+- All poles inside unit circle → Stable.
+- Any pole on/outside unit circle → Unstable.
+
+## 5. Impulse Response
+
+h[n] = inverse Z-transform of H(z)
+
+1/(1−az⁻¹) ↔ aⁿu[n]
+
+Example:
+h[n] = (0.4)ⁿu[n]
+
+## 6. Finding the Output
+
+Y(z) = X(z) × H(z)
+
+For x[n] = δ[n] − δ[n−2]:
+
+X(z) = 1 − z⁻²
+
+Y(z) = (1−z⁻²)/(1−0.4z⁻¹)
+
+Split into two terms:
+
+Y(z) = 1/(1−0.4z⁻¹)
+       − z⁻²/(1−0.4z⁻¹)
+
+Inverse Z-transform:
+
+y[n] = (0.4)ⁿu[n]
+       − (0.4)ⁿ⁻²u[n−2]
+
+## 7. Time Shifting
+
+z⁻ᵏX(z) ↔ x[n−k]
+
+Always shift both the exponent and unit step.
