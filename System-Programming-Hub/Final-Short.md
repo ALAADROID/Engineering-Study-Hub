@@ -1,129 +1,75 @@
-# Week 9 — Container Technology
+# Week 9 – Container Technology
+## Quick Exam Review
 
-## 1. Containers vs. VMs
-- Container: Shares the host kernel.
-- VM: Has its own kernel.
-- Containers are lighter and faster.
+### 1. Virtual Machines vs Containers
+- VM = Virtual hardware + Guest OS
+- Hypervisor = Manages virtual machines
+- VM = Own kernel
+- Container = Shares host kernel
+- VM = Heavy, slower startup
+- Container = Lightweight, faster startup
 
-## 2. Namespaces (Isolation)
-What can a process SEE?
+### 2. Namespaces
+- Namespaces = Isolation (العزل)
+- PID = Process IDs
+- NET = Network interfaces
+- MNT = Mount points / Filesystem
+- UTS = Hostname & domain name
+- UTS = UNIX Time-Sharing
+- IPC = Inter-process communication
+- USER = User & group IDs
+- CGROUP = Cgroup visibility
 
-- PID → Processes
-- NET → Network
-- MNT → Filesystem
-- UTS → Hostname
-- USER → User IDs
-- CGROUP → Cgroup visibility
-- IPC → Inter-process communication
+### 3. Cgroups
+- Cgroups = Resource limits (تحديد الموارد)
+- CPU = CPU usage
+- Memory = RAM usage
+- I/O = Disk read/write usage
+- PIDs = Number of processes
+- CPU shares = Relative priority
+- CPU quota = Maximum CPU limit
+- OOM = Out of Memory
 
-## 3. cgroups (Resource Control)
-How much resources can a process USE?
+### Important Numbers
+- 1 CPU = 1 billion NanoCPUs
+- 512 MiB = 536,870,912 bytes
 
-- CPU → CPU usage
-- Memory → RAM usage
-- CPU shares → Relative priority
-- CPU quota → Maximum CPU limit
-- OOM → Memory limit exceeded
-
-Important:
-- 1 CPU = 1 billion NanoCPUs.
-- 512 MB = 536,870,912 bytes.
-
-## 4. OverlayFS ⭐ IMPORTANT
-
-- LowerDir → Read-only image layers.
-- UpperDir → Writable container layer.
-- MergedDir → Combined filesystem view.
+### 4. OverlayFS ⭐ IMPORTANT
+- OverlayFS = Layered filesystem
+- LowerDir = Read-only image layers
+- UpperDir = Writable container layer
+- MergedDir = Combined filesystem view
+- WorkDir = Internal working directory
 
 ### Copy-on-Write (CoW)
-When modifying an existing file:
-1. Copy the file from LowerDir to UpperDir.
-2. Modify the copy.
-3. Original image remains unchanged.
+- CoW = Copy before modification
+- Step 1 = Copy LowerDir → UpperDir
+- Step 2 = Modify the copy
+- Original image = Unchanged
+- Delete lower file = Whiteout
 
-### Remember
-- Images are immutable.
-- Each container has its own writable layer.
-- Containers can share image layers.
-- Removing a container deletes its writable layer.
-- Named volumes preserve data after container removal.
+### 5. Container Storage
+- Image = Read-only template
+- Container = Running instance of an image
+- Immutable = Cannot be changed
+- Writable layer = Container-specific changes
+- Shared layers = Multiple containers share image layers
+- Volume = Persistent data storage
+- Bind mount = Host file/directory mounted into container
+- Remove container = Writable layer deleted
+- Named volume = Data survives container removal
 
----
-
-# Week 10 — Docker Images & Dockerfiles
-
-## 1. Image vs. Container
-- Image → Read-only template.
-- Container → Runtime instance of an image.
-
-## 2. Tags vs. Digests
-- Tag → Mutable reference.
-- Digest → Immutable content identifier.
-- latest does NOT guarantee newest version.
-- Digest provides stronger reproducibility.
-
-## 3. Dockerfile Instructions ⭐
-
-- FROM → Base image.
-- RUN → Executes during build.
-- COPY → Copies files into image.
-- CMD → Default runtime command.
-- ENTRYPOINT → Main executable.
-- WORKDIR → Working directory.
-- ARG → Build-time variable.
-- ENV → Build and runtime variable.
-- EXPOSE → Documents container port.
-- USER → Sets execution user.
-
-## 4. Image Layers
-- RUN and COPY create filesystem layers.
-- ENV, CMD and EXPOSE are metadata.
-- Shared layers reduce storage.
-
-## 5. Build Cache ⭐
-- Unchanged steps can reuse cache.
-- Changing a step can invalidate subsequent steps.
-- Copy dependencies before application code.
-
-## 6. Multi-Stage Build
-- Separates build and runtime stages.
-- Reduces final image size.
-- Excludes unnecessary build tools.
-
-## 7. Port Mapping ⭐
--p HOST_PORT:CONTAINER_PORT
-
-Example:
--p 8080:3000
-
-- Host port = 8080
-- Container port = 3000
-- EXPOSE does NOT publish ports.
-
-## 8. Other Important Concepts
-- .dockerignore → Excludes files from build context.
-- Non-root USER → Reduces privileges.
-- docker save/load → Save and restore images.
-- docker export/import → Container filesystem.
-- docker history → Shows image build history.
-
----
-
-# Quick Exam Revision
-
-- Namespaces → Isolation
-- cgroups → Resource limits
-- OverlayFS → Layered filesystem
-- CoW → Copy before modification
-- LowerDir → Read-only
-- UpperDir → Writable
-- MergedDir → Combined view
-- Volume → Persistent data
-- RUN → Build time
-- CMD → Runtime
-- ARG → Build only
-- ENV → Build + runtime
-- Digest → Reproducibility
-- Multi-stage → Smaller image
-- EXPOSE → Documentation
-- -p → Port publishing
+### 6. Main Keywords to Memorize ⭐
+- Namespaces = Isolation
+- Cgroups = Resource limits
+- Namespaces = What a process can see
+- Cgroups = How much a process can use
+- OverlayFS = Layered filesystem
+- CoW = Copy before modification
+- LowerDir = Read-only
+- UpperDir = Writable
+- MergedDir = Combined view
+- Volume = Persistence
+- Image = Immutable
+- VM = Hardware virtualization
+- Container = OS-level virtualization
